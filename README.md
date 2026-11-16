@@ -1,83 +1,90 @@
 # 🦀 DIM — Disney Infinity Modding
 
-> **Umbrella repository uniting all open-source Disney Infinity 3.0 (PC) modding projects, tools, and extensions created and maintained by [Lucas Lhomme (Crabe)](https://github.com/LucasLhomme).**
+> **Central umbrella repository uniting all public Disney Infinity 3.0 (PC) modding projects, tools, and extensions created and maintained by [Lucas Lhomme (Crabe)](https://github.com/LucasLhomme).**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Submodules](https://img.shields.io/badge/Git-Submodules-orange.svg)](#structure-du-projet)
+[![Submodules](https://img.shields.io/badge/Git-Submodules-orange.svg)](#project-structure)
 [![Platform](https://img.shields.io/badge/Platform-Disney%20Infinity%203.0%20(PC)-purple.svg)](https://github.com/LucasLhomme/DIM)
 
 ---
 
-## 📂 Structure du Projet
+## 📂 Project Structure
 
-L'ensemble des projets publics est regroupé par rôle au sein de l'arborescence :
+All public projects are organized by role and responsibility:
 
 ```text
 DIM/
 ├── core/
-│   └── CrabeLoader/                   # Modloader C++/Octane Engine pour DI 3.0
+│   └── CrabeLoader/                    # C++/Octane Engine modloader for DI 3.0
 ├── multiplayer/
-│   └── DisneyInfinity-SplitScreenMods/ # Mod 2-joueurs en écran scindé (PC)
+│   └── DisneyInfinity-SplitScreenMods/ # 2-player local split-screen mod (PC)
 ├── tools/
-│   └── DisneyInfinityCreator/         # Outils de création d'assets et scripts de build
+│   └── DisneyInfinityCreator/          # Modding SDK, asset generator & build tools
 └── mods/
-    ├── CrabeMenu/                     # Menu & UI in-game injecté via CrabeLoader
-    ├── DisneyInfinityPortal/          # Émulation & gestion du portail / figurines
-    └── DisneyInfinityComplete/        # Déblocage de contenu, skilltrees et personnages
+    ├── CrabeMenu/                      # In-game overlay menu loaded via CrabeLoader
+    ├── DisneyInfinityPortal/           # Physical portal emulator & figure progression
+    └── DisneyInfinityComplete/         # Content, character & skill tree unlocker
 ```
 
 ---
 
-## 📦 Projets Inclus
+## 📦 Included Submodules
 
-| Catégorie | Dépôt | Description |
+| Category | Repository | Description |
 | :--- | :--- | :--- |
-| **Core** | [`core/CrabeLoader`](https://github.com/LucasLhomme/CrabeLoader) | Modloader C++ open-source exploitant le moteur Octane pour charger dynamiquement du code et des mods. |
-| **Multiplayer** | [`multiplayer/DisneyInfinity-SplitScreenMods`](https://github.com/LucasLhomme/DisneyInfinity-SplitScreenMods) | Support du mode multijoueur local en écran partagé à 2 joueurs sur PC. |
-| **Tools** | [`tools/DisneyInfinityCreator`](https://github.com/LucasLhomme/DisneyInfinityCreator) | Suite d'outils et scripts d'automatisation pour créer, packager et tester des mods. |
-| **Mods** | [`mods/CrabeMenu`](https://github.com/LucasLhomme/CrabeMenu) | Menu overlay intégré au jeu permettant de configurer les mods et d'accéder aux fonctionnalités en temps réel. |
-| **Mods** | [`mods/DisneyInfinityPortal`](https://github.com/LucasLhomme/DisneyInfinityPortal) | Gestion / émulation logicielle du portail Disney Infinity et suivi de la progression des figurines. |
-| **Mods** | [`mods/DisneyInfinityComplete`](https://github.com/LucasLhomme/DisneyInfinityComplete) | Mod de complétion pour débloquer l'ensemble des personnages et arbres de compétences. |
+| **Core** | [`core/CrabeLoader`](https://github.com/LucasLhomme/CrabeLoader) | Open-source C++ modloader leveraging the Octane Engine to dynamically load custom code, hooks, and mods. |
+| **Multiplayer** | [`multiplayer/DisneyInfinity-SplitScreenMods`](https://github.com/LucasLhomme/DisneyInfinity-SplitScreenMods) | Enables 2-player split-screen gameplay on Disney Infinity 3.0 (PC). |
+| **Tools** | [`tools/DisneyInfinityCreator`](https://github.com/LucasLhomme/DisneyInfinityCreator) | Automation scripts, packaging utilities, and development toolchain for creating mods. |
+| **Mods** | [`mods/CrabeMenu`](https://github.com/LucasLhomme/CrabeMenu) | Real-time in-game overlay menu to toggle mods, tweaks, and dev features. |
+| **Mods** | [`mods/DisneyInfinityPortal`](https://github.com/LucasLhomme/DisneyInfinityPortal) | Software emulation and state tracking for the physical Disney Infinity Portal and character figures. |
+| **Mods** | [`mods/DisneyInfinityComplete`](https://github.com/LucasLhomme/DisneyInfinityComplete) | Mod unlocking all characters, costumes, items, and skill trees. |
 
 ---
 
-## 🚀 Prise en main
+## 🚀 Getting Started
 
-### 1. Cloner le hub avec tous les sous-projets
+### 1. Clone the Hub with All Submodules
 
-Pour récupérer l'ensemble des dépôts d'un seul coup avec leur code :
+To clone this umbrella repository along with all nested projects and their full sources:
 
 ```bash
 git clone --recurse-submodules https://github.com/LucasLhomme/DIM.git
 cd DIM
 ```
 
-*(Si vous aviez déjà cloné sans le drapeau `--recurse-submodules`, lancez simplement `git submodule update --init --recursive`)*.
+*(If you already cloned without `--recurse-submodules`, initialize them with `git submodule update --init --recursive`)*.
 
-### 2. Mettre à jour tous les sous-modules sur leur dernier `main`
+### 2. Fast-Forward All Submodules to Latest `main`
 
-Chaque sous-module est configuré pour suivre sa branche `main` respective. Pour synchroniser tous les dépôts avec leur dernière version sur GitHub :
+Every submodule tracks its own remote `main` branch. To fetch and fast-forward all submodules to their latest commit:
 
 ```bash
 git submodule update --remote --merge
 ```
 
-### 3. Travailler dans un sous-module
+### 3. Working Inside a Submodule
 
-Pour développer dans un des sous-projets :
+Each subdirectory is a complete standalone Git repository:
+
 ```bash
 cd core/CrabeLoader
 git checkout main
-# Vous êtes directement dans le repo CrabeLoader sur sa branche de travail
+# You are now on the working branch of CrabeLoader
 ```
 
 ---
 
-## 📜 Licence & Crédits
+## 🔄 Automated Submodule Sync
 
-Tous les projets réunis dans ce dépôt sont **open-source** et libres d'utilisation sous licence **MIT avec attribution obligatoire**.
+This repository includes a scheduled [GitHub Action](.github/workflows/update-submodules.yml) running daily (and dispatchable manually) that checks upstream changes on each submodule's `main` branch and commits pointer updates automatically.
 
-> **Condition d'attribution :**
-> Vous êtes libre d'utiliser, étudier, modifier et redistribuer ces projets, à la seule condition de **conserver la mention de crédit à l'auteur original : Lucas Lhomme (Crabe)** dans vos documentations, crédits ou dérivés.
+---
 
-Voir le fichier [`LICENSE`](LICENSE) pour le texte complet.
+## 📜 License & Attribution
+
+All projects hosted under this umbrella repository are **open-source** and freely usable under the **MIT License with mandatory attribution**.
+
+> **Attribution Requirement:**  
+> You are free to use, inspect, modify, and redistribute these projects, provided that you **retain explicit author credit to Lucas Lhomme (Crabe)** in your documentation, derivative works, and mod credits.
+
+See the [`LICENSE`](LICENSE) file for the full legal text.
