@@ -1,0 +1,24 @@
+[submodule "core/CrabeLoader"]
+	path = core/CrabeLoader
+	url = https://github.com/LucasLhomme/CrabeLoader.git
+	branch = main
+[submodule "multiplayer/DisneyInfinity-SplitScreenMods"]
+	path = multiplayer/DisneyInfinity-SplitScreenMods
+	url = https://github.com/LucasLhomme/DisneyInfinity-SplitScreenMods.git
+	branch = main
+[submodule "tools/DisneyInfinityCreator"]
+	path = tools/DisneyInfinityCreator
+	url = https://github.com/LucasLhomme/DisneyInfinityCreator.git
+	branch = main
+[submodule "mods/CrabeMenu"]
+	path = mods/CrabeMenu
+	url = https://github.com/LucasLhomme/CrabeMenu.git
+	branch = main
+[submodule "mods/DisneyInfinityPortal"]
+	path = mods/DisneyInfinityPortal
+	url = https://github.com/LucasLhomme/DisneyInfinityPortal.git
+	branch = main
+[submodule "mods/DisneyInfinityComplete"]
+	path = mods/DisneyInfinityComplete
+	url = https://github.com/LucasLhomme/DisneyInfinityComplete.git
+	branch = main
